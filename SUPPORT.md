@@ -4,13 +4,13 @@
 
 ### 🐛 Bugs y Issues
 - **dondefelipe**: [Issues](https://github.com/Adriyache32/dondefelipe/issues)
-- **AI-Launcher-Pro**: [Issues](https://github.com/Adriyache32/AI-Launcher-Pro/issues)
-- **MCCTL**: [Issues](https://github.com/Adriyache32/MCCTL/issues)
+- **ai-cli-launcher**: [Issues](https://github.com/Adriyache32/ai-cli-launcher/issues)
+- **mc-server-monitor**: [Issues](https://github.com/Adriyache32/mc-server-monitor/issues)
 - **MojoLauncher**: [Issues](https://github.com/Adriyache32/MojoLauncher/issues)
-- **rootkit-pro**: [Issues](https://github.com/Adriyache32/rootkit-pro/issues) ⚠️ Sin detalles sensibles
+- **android-unlock-toolkit**: [Issues](https://github.com/Adriyache32/android-unlock-toolkit/issues) ⚠️ Sin detalles sensibles
 
 ### 💬 Discusiones y Preguntas
-- **GitHub Discussions** habilitado en: dondefelipe, AI-Launcher-Pro, MCCTL
+- **GitHub Discussions** habilitado en: dondefelipe, ai-cli-launcher, mc-server-monitor
 - **Discord**: [discord.gg/nervalia](https://discord.gg/nervalia) (comunidad Minecraft)
 
 ### 📧 Contacto Directo

@@ -17,17 +17,17 @@
 - Sanitizar con `esc()` antes de `innerHTML`
 - Ver [CONTRIBUTING.md](https://github.com/Adriyache32/dondefelipe/blob/main/CONTRIBUTING.md)
 
-### AI-Launcher-Pro
+### ai-cli-launcher
 - `flake8` pasa
 - Type hints en funciones nuevas
 - Tests para nueva funcionalidad
 
-### MCCTL
+### mc-server-monitor
 - `flake8` + `pytest` pasan
 - Docker build exitoso
 - Validar RCON commands
 
-### rootkit-pro
+### android-unlock-toolkit
 - **Leer SECURITY.md primero**
 - Solo dispositivos propios en tests
 - flake8 pasa

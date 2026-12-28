@@ -27,12 +27,12 @@ Esta política cubre todos los repositorios públicos bajo `Adriyache32/*`:
 
 ### Proyectos Críticos (Alta prioridad)
 - **dondefelipe** - Datos de estudiantes, economía gamificada, Firebase
-- **rootkit-pro** - Herramienta root/unlock, ADB/Fastboot, riesgo físico
+- **android-unlock-toolkit** - Herramienta root/unlock, ADB/Fastboot, riesgo físico
 - **MojoLauncher** - Fork PojavLauncher, distribución APK
 
 ### Proyectos Estándar
-- **AI-Launcher-Pro** - Integración APIs IA, claves en env vars
-- **MCCTL** - RCON, credenciales servidor Minecraft
+- **ai-cli-launcher** - Integración APIs IA, claves en env vars
+- **mc-server-monitor** - RCON, credenciales servidor Minecraft
 - **Adriyache32.github.io** - Landing estática
 
 ## Medidas de Seguridad Implementadas
@@ -45,19 +45,19 @@ Esta política cubre todos los repositorios públicos bajo `Adriyache32/*`:
 - Bridge Minecraft: Origin check + CSRF token
 - Sin claves sensibles en localStorage
 
-### rootkit-pro
+### android-unlock-toolkit
 - Análisis de riesgo obligatorio (0-100) antes de operaciones
 - Backup automático antes de unlock
 - Botón de pánico (restaura backup + detiene todo)
 - Validación integridad binarios ADB/Fastboot
 - Solo dispositivos propios (documentado)
 
-### AI-Launcher-Pro
+### ai-cli-launcher
 - Claves API solo en variables de entorno
 - Modo offline (Ollama) por defecto
 - No telemetría, no tracking
 
-### MCCTL
+### mc-server-monitor
 - Credenciales RCON en env vars / config.yaml (no hardcoded)
 - Validación inputs antes de enviar comandos
 
@@ -66,10 +66,10 @@ Esta política cubre todos los repositorios públicos bajo `Adriyache32/*`:
 | Proyecto | Versión | Estado |
 |----------|---------|--------|
 | dondefelipe | main | ✅ Activo |
-| rootkit-pro | main | ✅ Activo |
+| android-unlock-toolkit | main | ✅ Activo |
 | MojoLauncher | v3_openjdk | ✅ Activo |
-| AI-Launcher-Pro | main | ✅ Activo |
-| MCCTL | main | ✅ Activo |
+| ai-cli-launcher | main | ✅ Activo |
+| mc-server-monitor | main | ✅ Activo |
 
 ## Hallazgos Recientes
 
